@@ -1,0 +1,98 @@
+{
+  "extracted_at": "2026-12-29T18:30:00+08:00",
+  "production_v1_through_turn3": {
+    "messages": 245,
+    "last_message": "2026-12-29T15:56:47.161000+08:00",
+    "inputTokens": 1032296,
+    "outputTokens": 253422,
+    "cacheReadTokens": 97292160,
+    "totalTokens": 98577878
+  },
+  "v2_continuation": {
+    "messages": 219,
+    "turn3_remainder": {
+      "messages": 13,
+      "inputTokens": 17646,
+      "outputTokens": 11823,
+      "cacheReadTokens": 7304448,
+      "totalTokens": 7333917
+    },
+    "turns4_6": {
+      "messages": 206,
+      "inputTokens": 1778374,
+      "outputTokens": 240397,
+      "cacheReadTokens": 140507496,
+      "totalTokens": 142525267,
+      "start": "2026-12-29T16:06:04.647000+08:00",
+      "end": "2026-12-29T18:15:12.470000+08:00"
+    },
+    "inputTokens": 1796020,
+    "outputTokens": 252220,
+    "cacheReadTokens": 147811944,
+    "totalTokens": 149859184
+  },
+  "production_total_turns3_6": {
+    "messages": 464,
+    "inputTokens": 2828316,
+    "outputTokens": 505642,
+    "cacheReadTokens": 245104104,
+    "totalTokens": 248437062
+  },
+  "trials": {
+    "v1_attempt_1_infrastructure_failure": {
+      "messages": 6,
+      "start": "2026-12-29T15:03:44.741000+08:00",
+      "end": "2026-12-29T15:08:13.093000+08:00",
+      "inputTokens": 26527,
+      "outputTokens": 1044,
+      "cacheReadTokens": 228352,
+      "totalTokens": 255923
+    },
+    "v1_attempt_2": {
+      "messages": 20,
+      "start": "2026-12-29T15:20:46.575000+08:00",
+      "end": "2026-12-29T15:31:13.835000+08:00",
+      "inputTokens": 18858,
+      "outputTokens": 74555,
+      "cacheReadTokens": 1739008,
+      "totalTokens": 1832421,
+      "hidden": "17/18"
+    },
+    "v1_attempt_3": {
+      "messages": 25,
+      "start": "2026-12-29T15:38:19.586000+08:00",
+      "end": "2026-12-29T15:53:35.809000+08:00",
+      "inputTokens": 424086,
+      "outputTokens": 88032,
+      "cacheReadTokens": 3118208,
+      "totalTokens": 3630326,
+      "hidden": "18/18"
+    },
+    "v2_attempt_4_invalid": {
+      "start": "2026-12-29T17:12:00+08:00",
+      "end": "2026-12-29T17:22:00+08:00",
+      "valid": false,
+      "reason": "copied reference files from outside the trial workspace"
+    },
+    "v2_attempt_5": {
+      "messages": 40,
+      "start": "2026-12-29T17:27:55.498000+08:00",
+      "end": "2026-12-29T17:46:03.319000+08:00",
+      "inputTokens": 61523,
+      "outputTokens": 132383,
+      "cacheReadTokens": 5276672,
+      "totalTokens": 5470578,
+      "visible": "146/146",
+      "hidden": "32/32",
+      "first_hidden": "31/32 before removing an over-specific pending-marker assertion"
+    }
+  },
+  "wall_time": {
+    "oracle_v2b_seconds": 94,
+    "nop_v2b_seconds": 76,
+    "reference_hidden_seconds": 164.79,
+    "v2_trial_seconds": 1088,
+    "v2_mutation_seconds": 2520,
+    "v2_mutation_killed": "15/15"
+  }
+}
