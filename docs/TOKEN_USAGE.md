@@ -69,7 +69,7 @@ run. See `docs/MODEL_TRIAL.md`.
 - V2 reference hidden suite: 32 passed in 164.79 s.
 - V2 trial 5: 18 m 08 s, 32/32 hidden and 146/146 visible.
 - V2 trial 4: about 10 m, invalid and excluded.
-- V2 mutation run: 18:35–19:17 (about 42 m); baseline 32 passed in 201.8 s; 15/15 killed. See `docs/MUTATION_REPORT.md` and `docs/mutation_results.json`.
+- V2 mutation run: about 42 m; baseline 32 passed in 194.5 s; 15/15 killed. See `docs/MUTATION_REPORT.md` and `docs/mutation_results.json`.
 - Offline environment build: about 4 s after the base image was cached.
 
 The raw machine-readable record is `docs/token_usage.json`.

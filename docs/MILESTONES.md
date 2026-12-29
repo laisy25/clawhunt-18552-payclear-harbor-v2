@@ -62,7 +62,7 @@ pytest -q tests/tieout_original/tests
 | Oracle | `harbor run -p . -a oracle` | 0 | 1.0; 176 passed in 47.77 s; job 1 m 34 s |
 | Nop | `harbor run -p . -a nop` | 0 | 0.0; 27 failed, 149 passed in 37.63 s; job 1 m 16 s |
 | Hardcoded fake | hidden suite against the separate fake package | 1 | 29 failed, 3 passed |
-| Mutation | `python mutation_test.py` | 0 (final; the first incorrect mutant matrix exited 1) | 15/15 killed; baseline 32 passed in 201.8 s; 18:35–19:17 |
+| Mutation | `python mutation_test.py` | 0 (final; the first incorrect mutant matrix exited 1) | 15/15 killed; baseline 32 passed in 194.5 s; about 42 m |
 | Clean v2 model trial | trial 5, isolated workspace | n/a | 146 visible, 32/32 hidden; 18 m 08 s |
 | Invalid v2 trial | trial 4, reference copied | n/a | excluded; 32/32 is not a valid trial result |
 
